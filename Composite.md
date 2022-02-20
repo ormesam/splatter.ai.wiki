@@ -1,5 +1,3 @@
-# Composite
-
 ## What is a Composite?
 A **Composite** is a node with one or more child nodes. The composite node's result depends on it's children. During the time it is processing it's children it will return Running. The most commonly used composite node is the [Sequencer](/docs/Sequencer.md).
 
