@@ -1,6 +1,6 @@
 ## What is a Sequencer?
 
-The **Sequencer** is a [composite](wiki/Composite) node. It will execute each child in sequence, returning failure if a child fails, and returning success if every child returned a successful status.
+The **Sequencer** is a [composite](/ormesam/splatter.ai/wiki/Composite) node. It will execute each child in sequence, returning failure if a child fails, and returning success if every child returned a successful status.
 
 ## Example
 
@@ -26,6 +26,6 @@ Simple example of a patrolling NPC sequence
 
 **resetIfInterrupted** - boolean indicating if the sequence should start again if it gets interrupted.
 
-**abortType** - See [Composites](/docs/Composite.md#aborting)
+**abortType** - See [Composites](/ormesam/splatter.ai/wiki/Composite)
 
-**condition** - see [Composites](/docs/Composite.md#aborting)
+**condition** - see [Composites](/ormesam/splatter.ai/wiki/Composite)
