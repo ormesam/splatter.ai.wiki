@@ -26,6 +26,6 @@ Simple example of a patrolling NPC sequence
 
 **resetIfInterrupted** - boolean indicating if the sequence should start again if it gets interrupted.
 
-**abortType** - see [Composites](/ormesam/splatter.ai/wiki/Composite)
+**abortType** - see [Composite](/ormesam/splatter.ai/wiki/Composite)
 
-**condition** - see [Composites](/ormesam/splatter.ai/wiki/Composite)
+**condition** - see [Composite](/ormesam/splatter.ai/wiki/Composite)
