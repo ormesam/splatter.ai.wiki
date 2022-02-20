@@ -1,6 +1,6 @@
 ## What is a Selector?
 
-The **Selector** is a [composite](/docs/Composite.md) node and acts as an OR gate. It will execute each child in order, if the child returns success, the selector will return Success. If the child returns failure, the next child will be executed on the next update.
+The **Selector** is a [composite](/ormesam/splatter.ai/wiki/Composite) node and acts as an OR gate. It will execute each child in order, if the child returns success, the selector will return Success. If the child returns failure, the next child will be executed on the next update.
 
 ## Example
 
@@ -23,6 +23,6 @@ Simple example of a door selector
 
 ## Optional Parameters
 
-**abortType** - See [Composites](/docs/Composite.md#aborting)
+**abortType** - see [Composite](/ormesam/splatter.ai/wiki/Composite)
 
-**condition** - see [Composites](/docs/Composite.md#aborting)
+**condition** - see [Composite](/ormesam/splatter.ai/wiki/Composite)
