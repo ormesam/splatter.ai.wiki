@@ -1,0 +1,2 @@
+## What is a Decorator?
+A **Decorator** is a node with a single child. Decorators are used to return a modified result of it's child. For example always return success, or invert the result of the child node.
