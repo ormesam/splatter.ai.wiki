@@ -1,6 +1,6 @@
 ## What is a Sequencer?
 
-The **Sequencer** is a [composite](/docs/Composite.md) node. It will execute each child in sequence, returning failure if a child fails, and returning success if every child returned a successful status.
+The **Sequencer** is a [composite](wiki/Composite) node. It will execute each child in sequence, returning failure if a child fails, and returning success if every child returned a successful status.
 
 ## Example
 
