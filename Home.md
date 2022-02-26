@@ -13,8 +13,6 @@ To add to your Unity project go to the Package Manager, click the plus in the to
 4. Attach the script to the GameObject
 5. The tree will be executed every frame
 
-View the [wiki](https://github.com/ormesam/splatter.ai/wiki) for more documentation.
-
 ## Example
 
 ```c#
